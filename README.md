@@ -1,8 +1,9 @@
-# First Python Number Guessing Game Version 2
+# First Python Number Guessing Game Version 3
 
 A command-Line guessing game with a secret number written in Python. Players try to guess the secret number while receiving real-time directional feedback until they guess correctly.
 
 ## Features
+- An added feature: The player now gets only 5 attempts at guessing the secret number. While loop has an "and" change/update into it to publish that guesses are less than 5.
 - Guess Counter: Tracks how many attempts the player takes and displays the final count at the end.
 - Interactive Loop: Continuously prompts the player for guesses until they successfuly match it with the secret number.
 - Directional Hints: Lets the user know whether each one of their guesses is "Too High" or "Too Low" to help them out a bit.
@@ -22,10 +23,16 @@ Enter a number: 12
 That's too high
 Try again: 4
 That's too low
-Try again: 7
-Congratulations! You've guessed the secret number after 3 guesses!
+Try again: 9
+That's too high
+Try again: 1
+That's too low
+Try again: 10
+Sorry, you ran out of tries.
+The secret number was 7
 ```
 ## Version History
 - Version 1: While loop with 'if/elif' comparisons and user input prompts.
 - Versions 2 : Added guess counter to track and display the total attempts by the player.
-- Versions 3-4 (Upcoming): Adding difficulty levels and a maximum limit of 5 attempts.
+- Versions 3: An added feature of only 5 attempts.
+- Version 4 (Upcoming): Choose a difficulty level
